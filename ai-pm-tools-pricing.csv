@@ -1,0 +1,9 @@
+team_size,seats,billing_model,annual_tco_low_usd,annual_tco_high_usd,monthly_per_seat_low_usd,monthly_per_seat_high_usd,primary_risk_factor,notes
+10-seat product team,10,Flat per-seat,3600,6000,30,50,Minimal; usage stays predictable,"Legacy platforms (Productboard, Aha!) primarily use flat per-seat. Rate limits may apply on lower tiers."
+10-seat product team,10,Credit/usage hybrid,2400,4800,20,40,Minimal; usage stays predictable,"Can be cheaper at small scale. Risk increases with task intensity (e.g. long transcript clustering)."
+50-seat department,50,Flat per-seat,18000,30000,30,50,Variable spikes during heavy quarterly planning cycles,"Annual TCO rises linearly. Vendor rate limits can stall sprint planning at peak demand."
+50-seat department,50,Credit/usage hybrid,22000,45000,37,75,Variable spikes during heavy quarterly planning cycles,"Costs exceed flat-seat at this tier if team runs intensive discovery or PRD generation cycles frequently."
+200-seat enterprise,200,Flat per-seat,72000,120000,30,50,Massive overages from unmonitored automated API webhooks,"Predictable at stable headcount. Expansion events (acquisitions, reorgs) require rapid contract renegotiation."
+200-seat enterprise,200,Credit/usage hybrid,95000,190000,40,79,Massive overages from unmonitored automated API webhooks,"Automated Gong/Zendesk pipelines feeding into AI platform can exhaust monthly credit pools mid-cycle without usage caps."
+any,any,Enterprise security add-ons,varies,2x_baseline_cost,varies,varies,SOC 2 Type II and zero-retention data privacy configurations,"Advanced compliance add-ons (SOC 2 Type II, SSO, zero-retention) typically double the baseline subscription cost."
+any,any,Annual vs monthly premium,15_pct_discount,30_pct_discount,varies,varies,Commitment risk if vendor reprices mid-year,"Annual contracts lock in credit rates. Recommended for stable teams; avoid for pilot programs or uncertain headcount."
